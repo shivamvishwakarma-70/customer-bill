@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Water Bill Calculator</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+<div class="container">
+
+<h1>💧 Water Bill Calculator</h1>
+
+<label>Customer Name</label>
+<input type="text" id="name" placeholder="Enter Customer Name">
+
+<label>Customer ID</label>
+<input type="text" id="id" placeholder="Enter Customer ID">
+
+<label>Mobile Number</label>
+<input type="text" id="mobile" placeholder="Enter Mobile Number">
+
+<label>Address</label>
+<textarea id="address" placeholder="Enter Address"></textarea>
+
+<label>Bill Amount (₹)</label>
+<input type="number" id="amount" placeholder="Enter Bill Amount">
+
+<label>Water Tax (₹)</label>
+<input type="number" id="tax" placeholder="Enter Water Tax">
+
+<button onclick="generateBill()">Generate Bill</button>
+
+<div class="result" id="result"></div>
+
+<hr>
+
+<h2>Calculator</h2>
+
+<input type="number" id="num1" placeholder="First Number">
+<input type="number" id="num2" placeholder="Second Number">
+
+<div class="btns">
+<button onclick="calculate('+')">+</button>
+<button onclick="calculate('-')">-</button>
+<button onclick="calculate('*')">×</button>
+<button onclick="calculate('/')">÷</button>
+</div>
+
+<h3 id="calcResult"></h3>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
